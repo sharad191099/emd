@@ -1,15 +1,15 @@
 const teamMembers = [
-{id: 1,name: "Amresh Verma",role: "Director & Experience Head",image: "/img/Teamimg/amreesh-verma.jpg",},
-{id: 2,name: "Amritanshu Rai",role: "Client Servicing",image: "/img/Teamimg/amritanshu-rai-new.jpg",},
-{id: 3,name: "pradeep Harshana",role: "Production head",image: "/img/Teamimg/pradeep-harsana-new-v2.jpg",},
-{id: 4,name: "Sharad Kumar",role: "Technology head",image: "/img/Teamimg/sharad-kumar.jpg",},
-{id: 5,name: "Satyam Gupta",role: "Copywriter",image: "/img/Teamimg/satyam.jpg",},
-{id: 6,name: "Vikram Mandal",role: "Event & Operations",image: "/img/Teamimg/vikram-mandal.jpg",},
-{id: 7,name: "Rishabh Singh",role: "3D Designing Head",image: "/img/Teamimg/rishabh-sharma-new.jpg",},
-{id: 8,name: "Kamal Verma",role: "2D Designing Head",image: "/img/Teamimg/kamal-verma-new.jpg",},
-{id: 9,name: "Kritika Kushwaha",role: "Artist Manager",image: "/img/Teamimg/kritika-kushwaha-new-v2.jpg",},
-{id: 10,name: "Anshi Singh",role: "Marketing Executive",image: "/img/Teamimg/anshi-singh-new.jpg",},
-{id: 11,name: "Tejasvi Kapoor Sareen",role: "Talent Acquisition",image: "/img/Teamimg/tejasvi-kapoor-sareen.jpg",},
+{id: 1,name: "Amresh Verma",role: "Director & Experience Head",image: "/assets/img/team/amreesh-verma.jpg",},
+{id: 2,name: "Amritanshu Rai",role: "Client Servicing",image: "/assets/img/team/amritanshu-rai-new.jpg",},
+{id: 3,name: "pradeep Harshana",role: "Production head",image: "/assets/img/team/pradeep-harsana-new-v2.jpg",},
+{id: 4,name: "Sharad Kumar",role: "Technology head",image: "/assets/img/team/sharad-kumar.jpg",},
+{id: 5,name: "Satyam Gupta",role: "Copywriter",image: "/assets/img/team/satyam.jpg",},
+{id: 6,name: "Vikram Mandal",role: "Event & Operations",image: "/assets/img/team/vikram-mandal.jpg",},
+{id: 7,name: "Rishabh Singh",role: "3D Designing Head",image: "/assets/img/team/rishabh-sharma-new.jpg",},
+{id: 8,name: "Kamal Verma",role: "2D Designing Head",image: "/assets/img/team/kamal-verma-new.jpg",},
+{id: 9,name: "Kritika Kushwaha",role: "Artist Manager",image: "/assets/img/team/kritika-kushwaha-new-v2.jpg",},
+{id: 10,name: "Anshi Singh",role: "Marketing Executive",image: "/assets/img/team/anshi-singh-new.jpg",},
+{id: 11,name: "Tejasvi Kapoor Sareen",role: "Talent Acquisition",image: "/assets/img/team/tejasvi-kapoor-sareen.jpg",},
 ];
 
 export default function TeamMembers() {

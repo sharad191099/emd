@@ -11,7 +11,7 @@ const navLinks = [
 const services= [
   {title: "CORPORATE EVENT", href: "/Services/corporate-event"},
   {title: "EXHIBITION ORGANISER", href: "/Services/exhibition-organiser"},
-  {title: "SPORTS EVENT", href: "/Services/sports-event"},
+  {title: "SPORTS EVENT", href: "/Services/sports-event-organiser"},
   {title: "ANNUAL DAY & SALES MEET", href: "/Services/annual-and-sales-meet-organiser"},
   {title: "BRAND PROMOTION & LAUNCH", href: "/Services/brand-promotion-company"},
   {title: "ENTERTAINMENT FOR EVENT", href: "/Services/corporate-event-entertainment-services"}

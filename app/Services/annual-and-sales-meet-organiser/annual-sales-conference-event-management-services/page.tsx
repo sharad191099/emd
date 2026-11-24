@@ -47,22 +47,21 @@ export default function annualconferenceeventpage() {
               ]}
               rightTitle="SERVICES" 
             />
-        <div className="flex min-h-[25px] w-full items-center justify-center">
+        <div className="flex min-h-[10px] w-full items-center justify-center md:min-h-[20px]">
       <img
-        src = "	https://event-management-delhi.com/assets/img/shape/star-1.png"
+        src = "/assets/img/shape/Star-1.png"
         alt = "Star">
         </img>
         </div>
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-10 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+      <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+             <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">Annual Conference</span>
               <span className="block text-[#1675b9]">organiser</span>
             </h1>
@@ -73,8 +72,8 @@ export default function annualconferenceeventpage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
-            <h2 className="text-[42px] leading-[1.2] font-semibold">Annual Sales Conference Management for Large Sales Teams</h2>
+          <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
+            <h2 className="text-[32px] leading-[1.2] font-semibold md:text-[42px]">Annual Sales Conference Management for Large Sales Teams</h2>
 
             <p className="mt-10">
               Your <a className="text-[red]" href="https://www.hire4event.com/service/corporate-annual-family-day-dealer-meet-sales-meet">annual sales conference</a> is far more than a routine meeting. It is the pivotal gathering where your entire sales force, leadership, regional heads, and partners unite with a singular focus: alignment and momentum. This event establishes the year's tone, launches new strategies, celebrates top performers, and ignites the collective energy that will drive the next twelve months of business forward.
@@ -85,7 +84,7 @@ export default function annualconferenceeventpage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -100,8 +99,8 @@ export default function annualconferenceeventpage() {
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
+        <section className="w-full bg-white px-4 py-12 sm:px-8">
+              <div className="mx-auto max-w-[1450px]">
       
       {/* Section 1 */}
       <div>
@@ -259,7 +258,7 @@ export default function annualconferenceeventpage() {
 
        <div className="mt-9 overflow-hidden rounded-xl">
             <img
-              src="https://www.event-management-delhi.com/assets/img/services/annual-sales-conference-event-management-services.jpg"
+              src="/assets/img/services/annual-sales-conference-event-management-services.jpg"
               alt="Annual Sales Conference Event Management Services"
               className="h-auto max-h-[700px] w-full object-cover"
             />

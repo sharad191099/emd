@@ -47,22 +47,21 @@ export default function sportstournamentpage() {
               ]}
               rightTitle="SERVICES"
             />
-        <div className="flex min-h-[25px] w-full items-center justify-center">
+        <div className="flex min-h-[10px] w-full items-center justify-center md:min-h-[20px]">
       <img
-        src = "	https://event-management-delhi.com/assets/img/shape/star-1.png"
+        src = "/assets/img/shape/Star-1.png"
         alt = "Star">
         </img>
         </div>
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-10 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+      <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">Sports Tournament</span>
               <span className="block text-[#1675b9]">Services</span>
             </h1>
@@ -73,8 +72,8 @@ export default function sportstournamentpage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
-            <h2 className="text-[42px] leading-[1.2] font-semibold">Services for Setting Up and Running Sports Tournaments</h2>
+          <div className="min-w-0 w-full pt-1 text-[16px] leading-[1.7] text-[#333333]">
+            <h2 className="text-[32px] leading-[1.2] font-semibold md:text-[42px]">Services for Setting Up and Running Sports Tournaments</h2>
 
             <p className="mt-10">
               We offer full Sports Tournament Setup & Management Services for businesses, schools, colleges, RWAs, clubs, brands, and institutions in Delhi, Noida, Gurgaon, Faridabad, Ghaziabad, and the greater Delhi NCR at Event-Management-Delhi.com. Our team will handle everything from setting up the tournament to running the matches on the day of the event to making sure everything goes well from start to finish. This includes <a className="text-[red]" href="https://www.hire4event.com/plan-your-event/sports-event/cricket-tournament-organiser">cricket tournaments</a>, football leagues, badminton competitions, marathons, athletics meets, inter-school sports days, and <a className="text-[red]" href="https://www.hire4event.com/sports-events">corporate sports fests</a>.
@@ -85,7 +84,7 @@ export default function sportstournamentpage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -100,8 +99,8 @@ export default function sportstournamentpage() {
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
+          <section className="w-full bg-white px-4 py-12 sm:px-8">
+      <div className="mx-auto max-w-[1450px]">
         <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}
@@ -381,7 +380,7 @@ export default function sportstournamentpage() {
 
       <div className="mt-9 overflow-hidden rounded-xl">
             <img
-              src="https://www.event-management-delhi.com/assets/img/services/sports-tournament-setup.jpg"
+              src="/assets/img/services/sports-tournament-setup.jpg"
               alt="Sports Tournament Setup & Management Services"
               className="h-auto max-h-[700px] w-full object-cover"
             />

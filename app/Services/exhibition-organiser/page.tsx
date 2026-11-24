@@ -53,19 +53,18 @@ export default function ExhibitionEventsPage() {
           { text: "DELHI", highlight: true },
           { text: "NCR" }
         ]}
-        backgroundVideo="https://www.event-management-delhi.com/assets/videos/upits-2025-msme-lok-bhawan.mp4"
+        backgroundVideo="/assets/videos/upits-2025-msme-lok-bhawan.mp4"
         description="We plan and execute exhibitions with strategic planning, creative stall design, and seamless coordination, ensuring maximum brand visibility, visitor engagement, and business impact."
       />
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-20 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+        <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+         <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">EXHIBITION</span>
               <span className="block text-[#1675b9]">ORGANISER</span>
             </h1>
@@ -76,7 +75,7 @@ export default function ExhibitionEventsPage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
+            <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
 
             <p className="mt-6">
               Planning a successful exhibition requires strategic thinking, creative presentation, and flawless execution. As a professional Exhibition Organiser, we help brands attract the right audience and generate business leads through well-managed exhibitions, trade shows, expos, product displays, and industry fairs. From exhibition concept development and stall design to venue coordination, branding, audio-visuals, lighting, and on-ground management — every detail is handled with precision to showcase your brand effectively.
@@ -87,7 +86,7 @@ export default function ExhibitionEventsPage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -98,13 +97,13 @@ export default function ExhibitionEventsPage() {
                 If you are looking to hire an experienced Exhibition Organiser in Delhi NCR who understands brand positioning, visitor engagement, and flawless execution, we are ready to help you plan your next successful exhibition.
             </p>
           </div>
-        </div>
+          </div>
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
-        <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
+          <section className="w-full bg-white px-4 py-12 sm:px-8">
+            <div className="mx-auto max-w-[1450px]">
+              <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}
       <div>

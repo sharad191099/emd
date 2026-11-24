@@ -49,19 +49,19 @@ export default function HeroHeader({
       className={`relative w-full overflow-hidden ${backgroundColor} ${className}`}
     >
       <div
-        className={`mx-auto grid w-full max-w-[1350px] grid-cols-1 items-center gap-8 px-6 py-16 sm:px-10 lg:gap-12 lg:px-8 ${
+        className={`mx-auto grid w-full max-w-[1450px] grid-cols-1 items-center gap-8 px-6 py-16 sm:px-10 lg:gap-12 lg:px-15 ${
           hasMedia
             ? "lg:grid-cols-2"
             : "lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)]"
         }`}
       >
         {/* Heading */}
-        <div className="relative z-10 min-w-[1000px]">
+        <div className="relative z-10 w-full min-w-0 lg:w-[1200px]">
           <h1
             className={`font-medium leading-[1.08] tracking-tight text-[#111111] ${
               hasMedia
-                ? "text-4xl sm:text-5xl lg:text-[clamp(40px,4vw,70px)]"
-                : "text-4xl sm:text-5xl lg:text-[clamp(42px,4.1vw,72px)]"
+                ? "text-4xl sm:text-5xl lg:text-[72px]"
+                : "text-4xl sm:text-5xl lg:text-[72px]"
             } ${headingClassName}`}
           >
             {heading.map((line, index) => (
@@ -129,7 +129,7 @@ export default function HeroHeader({
 
         {/* Right side */}
         <div
-          className={`relative flex min-w-0 items-center ${
+          className={`relative flex w-full min-w-0 items-center ${
             hasMedia
               ? "min-h-[220px] justify-center lg:min-h-[300px]"
               : "min-h-[100px] justify-center lg:justify-end"
@@ -161,7 +161,7 @@ export default function HeroHeader({
           {!hasMedia && !rightContent && rightTitle && (
             <div
               aria-hidden="true"
-              className="mb-20 max-w-full select-none whitespace-nowrap text-center text-[clamp(42px,7vw,130px)] font-extrabold leading-none tracking-tight text-[#eeeeee] lg:text-right"
+              className="mb-20 max-w-full select-none whitespace-nowrap text-center text-[80px] md:text-[130px] font-extrabold leading-none tracking-tight text-[#eeeeee] lg:text-right"
             >
               {rightTitle}
             </div>

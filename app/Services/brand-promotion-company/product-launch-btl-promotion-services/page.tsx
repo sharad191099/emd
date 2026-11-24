@@ -48,20 +48,19 @@ export default function productlaunchpage() {
             />
         <div className="flex min-h-[25px] w-full items-center justify-center">
       <img
-        src = "	https://event-management-delhi.com/assets/img/shape/star-1.png"
+        src = "/assets/img/shape/Star-1.png"
         alt = "Star">
         </img>
         </div>
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-10 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+      <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">Product Launch & BTL</span>
               <span className="block text-[#1675b9]">Promotions Planner</span>
             </h1>
@@ -72,8 +71,8 @@ export default function productlaunchpage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
-            <h2 className="text-[42px] leading-[1.2] font-semibold">High-Impact Product Launch & BTL Promotions for Strong Brand Visibility and Market Entry</h2>
+          <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
+            <h2 className="text-[32px] leading-[1.2] font-semibold md:text-[42px]">High-Impact Product Launch & BTL Promotions for Strong Brand Visibility and Market Entry</h2>
 
             <p className="mt-10">
                 To launch a product or run a BTL promotion today, you need more than just being seen. Brands need to enter the market with a clear plan, control, and purpose. Product launches and below-the-line promotions give people a chance to see, touch, and understand a product in real life. When planned carefully, these campaigns help brands build trust, clearly communicate value, and affect purchase decisions at the most basic level.
@@ -87,7 +86,7 @@ export default function productlaunchpage() {
             <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -99,8 +98,8 @@ export default function productlaunchpage() {
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
+          <section className="w-full bg-white px-4 py-12 sm:px-8">
+      <div className="mx-auto max-w-[1450px]">
       <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
       {/* Section 1 */}
       <div>
@@ -259,7 +258,7 @@ export default function productlaunchpage() {
       {/* Image */}
       <div className="mt-9 overflow-hidden rounded-xl">
             <img
-              src="https://www.event-management-delhi.com/assets/img/services/product-launch-btl-promotion-services.jpg"
+              src="/assets/img/services/product-launch-btl-promotion-services.jpg"
               alt="Product Launch & BTLPromotions"
               className="h-auto max-h-[700px] w-full object-cover"
             />

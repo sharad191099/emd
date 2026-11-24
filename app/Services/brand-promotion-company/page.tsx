@@ -43,19 +43,18 @@ export default function BrandEventsPage() {
           { text: "Brand Promotion", highlight: true },
           { text: "Solutions" }
         ]}
-        backgroundImage="https://event-management-delhi.com/assets/img/hero/brand-promotion-company.jpg"
+        backgroundImage="/assets/img/hero/brand-promotion-company.jpg"
         description="We plan and execute high-impact brand promotion campaigns with strategic planning, creative execution, and seamless on-ground coordination, ensuring strong audience engagement, consistent brand messaging, and maximum visibility across ATL and BTL platforms."
       />
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-20 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-20 lg:grid-cols-2">
+        <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">Brand Promotion </span>
               <span className="block text-[#1675b9]">Solutions</span>
             </h1>
@@ -66,7 +65,7 @@ export default function BrandEventsPage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
+          <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
             <p className="mt-10">
               EMD is the dedicated event management division of Hire4Event, created to deliver powerful, result-oriented marketing and brand activation solutions for leading brands across India. With deep industry experience and strong execution capabilities, EMD specializes in large-scale product launches, brand promotions, product sampling campaigns, and integrated ATL & BTL marketing events.
             </p>
@@ -81,7 +80,7 @@ export default function BrandEventsPage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -93,8 +92,8 @@ export default function BrandEventsPage() {
         </section>
 
 
-    <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
+    <section className="w-full bg-white px-4 py-12 sm:px-8">
+      <div className="mx-auto max-w-[1450px]">
         <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}

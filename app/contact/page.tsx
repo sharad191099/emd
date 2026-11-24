@@ -1,11 +1,11 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useState} from "react";
 import HeroHeader from "../../components/About/Header";
 
 export default function ContactPage() {
      const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event) => {
     event.preventDefault();
     setSubmitted(true);
   };

@@ -26,6 +26,7 @@ export default function ServicesPage() {
           { label: "Home", href: "/" },
           { label: "Services" },
         ]}
+        rightTitle="SERVICES"
       />
       {/* Your remaining Services page content */}
 

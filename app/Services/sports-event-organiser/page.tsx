@@ -53,19 +53,18 @@ export default function SportsEventsPage() {
           { text: "SPORTS EVENT", highlight: true },
           { text: "COMPANY IN INDIA" }
         ]}
-        backgroundImage="https://event-management-delhi.com/assets/img/hero/sports-event-organiser-banner.jpg"
+        backgroundImage="/assets/img/hero/sports-event-organiser-banner.jpg"
         description="We plan and execute sports events with strategic planning, professional event operations, and seamless coordination, ensuring high participant engagement, smooth execution, and strong brand visibility."
       />
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-20 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+      <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[clamp(36px,3.5vw,64px)]">
               <span className="block">Sports</span>
               <span className="block">Event</span>
               <span className="block text-[#1675b9]">Organiser</span>
@@ -77,7 +76,7 @@ export default function SportsEventsPage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[17px] leading-[1.7] text-[#333333]">
+         <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
             <p>A Group Company of Hire4Event</p>
 
             <p className="mt-1">
@@ -122,7 +121,7 @@ export default function SportsEventsPage() {
           <div
               className="relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -137,9 +136,9 @@ export default function SportsEventsPage() {
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
-        <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
+          <section className="w-full bg-white px-4 py-12 sm:px-8">
+            <div className="mx-auto max-w-[1450px]">
+            <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}
       <div>

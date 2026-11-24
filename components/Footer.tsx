@@ -28,7 +28,7 @@ export default function Footer() {
             className="mb-7 inline-flex items-center gap-1 text-4xl font-bold tracking-tight"
           >
               <img className="flex h-10 max-w-[1260px] items-center justify-center" 
-              src="https://www.event-management-delhi.com/assets/img/logo/emd-new-white-logo.webp">
+              src="/assets/img/logo/emd-new-white-logo.webp">
               </img>
           </Link>
 

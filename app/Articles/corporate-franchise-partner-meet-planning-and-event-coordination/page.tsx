@@ -29,11 +29,11 @@ export default function corporatefranchisepage() {
          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2 overflow-hidden">
 
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-1.jpg"
+              src="/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-1.jpg"
               className="h-auto max-h-[700px] w-full object-cover"
             />
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-2.jpg"
+              src="/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-2.jpg"
               className="h-auto max-h-[700px] w-full object-cover"
             />
           </div>

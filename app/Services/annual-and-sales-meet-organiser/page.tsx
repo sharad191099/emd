@@ -74,19 +74,18 @@ export default function annualeventpage() {
           { text: "MEET" },
           { text: "ORGANISER"}
         ]}
-        backgroundImage="https://event-management-delhi.com/assets/img/hero/annual-and-sales-meet-organisers.jpg"
+        backgroundImage="/assets/img/hero/annual-and-sales-meet-organisers.jpg"
         description="We plan and execute Annual Fests and Sales Meets with strategic planning, professional event operations, and seamless coordination—ensuring engaging experiences, flawless execution, and strong brand impact."
       />
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-20 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+       <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
-            <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[84px]">
+          <div className="min-w-0 w-full">
+            <h1 className="w-full min-w-0 text-[34px] font-bold uppercase leading-[1.1] tracking-tight text-[#111111] sm:text-[48px] lg:text-[64px)]">
               <span className="block">Annual & Sales </span>
               <span className="block text-[#1675b9]">Meet Organiser</span>
             </h1>
@@ -97,8 +96,8 @@ export default function annualeventpage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
-            <h2 className="text-[42px] text-black leading-[1.2] font-semibold">Corporate Event<br/>Management Company in Delhi</h2>
+          <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
+            <h2 className="text-[35px] text-black leading-[1.2] font-semibold md:text-[42px]">Corporate Event<br/>Management Company in Delhi</h2>
 
             <p className="mt-10">
               EMD by Hire4Event is a well-known and highly experienced event management company in Delhi, specializing in planning and executing corporate events of all scales. Backed by the legacy, infrastructure, and expertise of Hire4Event, EMD has successfully delivered impactful, well-organized, and result-driven corporate events for leading brands across India. From small internal employee meets to large-scale annual conferences and celebrations, we manage every aspect of corporate event planning with professionalism, creativity, and precision.
@@ -118,7 +117,7 @@ export default function annualeventpage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -130,9 +129,9 @@ export default function annualeventpage() {
         </section>
 
 
-          <section className="ml-8 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
-        <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
+         <section className="w-full bg-white px-4 py-12 sm:px-8">
+          <div className="mx-auto max-w-[1450px]">
+            <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}
       <div>

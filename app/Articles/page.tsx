@@ -2,7 +2,7 @@ import HeroHeader from "../../components/About/Header";
 import EventCard from "../../components/Article/EventCard";
 const events = [
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/gamification-zone-design-and-corporate-event-management-1.jpg",
+    image: "/assets/img/blogs/gamification-zone-design-and-corporate-event-management-1.jpg",
     category: "Gamification Zone Design and Corporate Event Management",
     date: "30/10/2026",
     title: "Gamification Zone Design and Corporate Event Management",
@@ -10,7 +10,7 @@ const events = [
     href: "/Articles/gamification-zone-design-and-corporate-event-management",
   },
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-1.jpg",
+    image: "/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-1.jpg",
     category: "Marathon Route Branding and Sponsor Activation Services",
     date: "29/10/2026",
     title: "Marathon Route Branding and Sponsor Activation Services",
@@ -18,7 +18,7 @@ const events = [
     href: "/Articles/marathon-route-branding-and-sponsor-activation-services",
   },
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/corporate-long-service-award-ceremony-planning-and-management-1.jpg",
+    image: "/assets/img/blogs/corporate-long-service-award-ceremony-planning-and-management-1.jpg",
     category: "Corporate Long-Service Award Ceremony Planning and Management",
     date: "23/10/2026",
     title: "Corporate Long-Service Award Ceremony Planning and Management",
@@ -26,7 +26,7 @@ const events = [
      href: "/Articles/corporate-long-service-award-ceremony-planning-and-management",
   },
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-1.jpg",
+    image: "/assets/img/blogs/corporate-franchise-partner-meet-planning-and-event-coordination-1.jpg",
     category: "Corporate Franchise Partner Meet Planning and Event Coordination",
     date: "16/10/2026",
     title: "Corporate Franchise Partner Meet Planning and Event Coordination",
@@ -34,7 +34,7 @@ const events = [
      href: "/Articles/corporate-franchise-partner-meet-planning-and-event-coordination",
   },
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/press-conference-live-streaming-and-broadcast-production-services-1.jpg",
+    image: "/assets/img/blogs/press-conference-live-streaming-and-broadcast-production-services-1.jpg",
     category: "Press Conference Live Streaming and Broadcast Production Services",
     date: "12/10/2026",
     title: "Press Conference Live Streaming and Broadcast Production Services",
@@ -42,7 +42,7 @@ const events = [
      href: "/Articles/press-conference-live-streaming-and-broadcast-production-services",
   },
   {
-    image: "https://www.event-management-delhi.com/assets/img/blogs/event-temporary-kitchen-infrastructure-and-catering-area-setup-services-1.jpg",
+    image: "/assets/img/blogs/event-temporary-kitchen-infrastructure-and-catering-area-setup-services-1.jpg",
     category: "Event Temporary Kitchen Infrastructure and Catering Area Setup Services",
     date: "12/10/2026",
     title: "Event Temporary Kitchen Infrastructure and Catering Area Setup Services",

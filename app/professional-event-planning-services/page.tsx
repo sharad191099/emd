@@ -15,7 +15,7 @@ export default function EMDPage() {
           { label: "Professional Event Planning Services" },
         ]}
         mediaType="video"
-        mediaSrc="https://www.event-management-delhi.com/assets/videos/845612.mp4"
+        mediaSrc="/assets/videos/845612.mp4"
         badgeText="PLAN •CREATE •MANAGE •EXECUTE "
       />
 

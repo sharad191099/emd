@@ -43,18 +43,17 @@ export default function EntertainmentEventsPage() {
           { text: "Event ", highlight: true },
           { text: "Entertainment Services by EMD" }
         ]}
-        backgroundImage="https://event-management-delhi.com/assets/img/hero/brand-promotion-company.jpg"
+        backgroundImage="/assets/img/hero/corporate-event-entertainment-services.jpg"
         description="We plan and deliver corporate event entertainment services with creative concepts, professional execution, and seamless coordination, ensuring engaging performances, smooth event flow, and a memorable brand experience."
       />
 
       {/* Add the remaining sports event page sections here */}
 
-      <section className="relative mx-auto max-w-auto px-6 py-16 lg:py-20 overflow-hidden bg-white">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 items-start gap-25 lg:grid-cols-2">
+      <section className="w-full bg-white py-12 lg:py-20">
+          <div className="mx-auto grid w-full max-w-[1450px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
 
           {/* LEFT SIDE: heading stays here, partner section is a component */}
-          <div className=" ml-70">
+          <div className="min-w-0 w-full">
             <h1 className="text-5xl font-bold uppercase leading-[1.2] tracking-tight text-[#111111] sm:text-6xl lg:text-[75px]">
               <span className="block">Entertainment for  </span>
               <span className="block text-[#1675b9]">Corporate Events</span>
@@ -66,7 +65,7 @@ export default function EntertainmentEventsPage() {
           </div>
 
           {/* RIGHT SIDE: regular page content, NOT a component */}
-          <div className="max-w-[1800px] pt-1 text-[16px] leading-[1.7] text-[#333333]">
+          <div className="min-w-0 w-full pt-1 text-[17px] leading-[1.7] text-[#333333]">
             <p className="mt-8">
               EMD is a premium corporate event entertainment company, powered by Hire4Event, delivering world-class entertainment solutions for corporate events across India and globally. Corporate event entertainment is our forte, and we specialize in curating unforgettable live experiences with the right artists, the right production, and seamless execution.<br/>From boardroom gatherings to large-scale corporate galas, EMD provides any artist, any entertainment format, anywhere in the world.
             </p>
@@ -89,7 +88,7 @@ export default function EntertainmentEventsPage() {
           <div
               className="mt-3 relative flex min-h-[270px] w-full items-center bg-contain bg-center bg-no-repeat px-12 py-10 sm:px-20"
               style={{
-                backgroundImage: "url('https://www.event-management-delhi.com/assets/img/bg/quote-text-bg.png')",
+                backgroundImage: "url('/assets/img/bg/quote-text-bg.png')",
               }}
             >
               <p className="text-base italic leading-7 text-black sm:text-lg">
@@ -101,9 +100,9 @@ export default function EntertainmentEventsPage() {
         </section>
 
 
-    <section className="ml-6 max-w-full bg-white px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-[1360px]">
-        <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
+        <section className="w-full bg-white px-4 py-12 sm:px-8">
+          <div className="mx-auto max-w-[1450px]">
+           <div className="grid grid-cols-1 gap-x-20 gap-y-10 md:grid-cols-2">
 
       {/* Section 1 */}
       <div>
