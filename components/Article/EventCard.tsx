@@ -2,20 +2,20 @@ import Link from "next/link";
 
 export type EventCardProps = {
   image: string;
-  category: string;
+  author: string;
   date: string;
   title: string;
   description: string;
-  href: string;
+  url: string;
 };
 
 export default function EventCard({
   image,
-  category,
+  author,
   date,
   title,
   description,
-  href,
+  url,
 }: EventCardProps) {
   return (
     <article className="group relative flex w-full flex-col items-center gap-6 border border-[#ffccc5] bg-white p-5 transition-all duration-500 ease-in-out hover:border-black hover:bg-[#111111] sm:flex-row sm:gap-8 sm:p-8 md:p-10">
@@ -30,42 +30,35 @@ export default function EventCard({
       </div>
 
       {/* Event Content */}
-      <div className="min-w-0 ml-5 flex-1">
-        <a href={href}>
+      <div className="ml-5 min-w-0 flex-1">
+        <Link href={url}>
+          <div className="mb-5 flex flex-wrap items-center gap-3">
+            <span className="rounded-full border border-gray-200 px-4 py-1 text-xs text-gray-700 transition-colors duration-500 group-hover:border-gray-600 group-hover:text-white sm:text-sm">
+              {author}
+            </span>
 
-        {/* Category and Date */}
-        <div className="mb-5 flex flex-wrap items-center gap-3">
+            <span className="rounded-full border border-gray-200 px-4 py-1 text-xs text-gray-700 transition-colors duration-500 group-hover:border-gray-600 group-hover:text-white sm:text-sm">
+              {date}
+            </span>
+          </div>
 
-          <span className="rounded-full border border-gray-200 px-4 py-1 text-xs text-gray-700 transition-colors duration-500 group-hover:border-gray-600 group-hover:text-white sm:text-sm">
-            {category}
-          </span>
+          <h2 className="text-xl font-medium leading-snug text-black transition-colors duration-500 group-hover:text-white sm:text-2xl">
+            {title}
+          </h2>
 
-          <span className="rounded-full border border-gray-200 px-4 py-1 text-xs text-gray-700 transition-colors duration-500 group-hover:border-gray-600 group-hover:text-white sm:text-sm">
-            {date}
-          </span>
-
-        </div>
-
-        {/* Title */}
-        <h2 className="text-xl font-medium leading-snug text-black transition-colors duration-500 group-hover:text-white sm:text-2xl">
-          {title}
-        </h2>
-
-        {/* Description */}
-        <p className="mt-5 max-w-[680px] text-sm leading-7 text-gray-700 transition-colors duration-500 group-hover:text-gray-300 sm:text-base">
-          {description}
-        </p>
-       </a>
+          <p className="mt-5 max-w-[680px] text-sm leading-7 text-gray-700 transition-colors duration-500 group-hover:text-gray-300 sm:text-base">
+            {description}
+          </p>
+        </Link>
       </div>
 
       {/* Circular Link */}
       <Link
-        href={href}
+        href={url}
         aria-label={`Read more about ${title}`}
-        className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#1680c4] bg-transparent transition-all duration-500 ease-in-out group-hover:border-blue group-hover:bg-white sm:ml-auto"
+        className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#ffccc5] text-xl text-[#1680c4] transition-all duration-500 group-hover:border-white group-hover:bg-white sm:ml-auto"
       >
       </Link>
-
     </article>
   );
 }

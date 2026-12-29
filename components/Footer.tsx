@@ -2,9 +2,9 @@ import Link from "next/link";
 
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/About" },
-  { label: "Services", href: "/Services" },
-  { label: "Articles", href: "/Articles" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/service" },
+  { label: "Articles", href: "/articles" },
   { label: "EMD Noida", href: "/event-management-service-noida"},
   { label: "Contact Us", href: "/contact" },
   {label: "EMD - Event Management Company",href: "/professional-event-planning-services"}
@@ -12,7 +12,7 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="mt-15 relative w-full overflow-hidden bg-[url('https://www.event-management-delhi.com/assets/img/bg/footer-bgshape.png')] bg-cover bg-center text-white">
+    <footer className="mt-15 relative w-full overflow-hidden bg-[url('/assets/img/bg/footer-bgshape.png')] bg-cover bg-center text-white">
 
       {/* Decorative curved background */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#1675b4]/90 via-[#20528d]/90 to-[#24245e]/95"/>

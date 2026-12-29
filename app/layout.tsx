@@ -11,9 +11,16 @@ const raleway = Raleway({
   weight: ["400", "500", "600", "700", "800"],
 });
 export const metadata: Metadata = {
-  title: "EMD - Event Management",
-  description: "Professional event management services.",
+  title: " Event Management Company in Delhi NCR | EMD Events",
+  description: "Hire a professional event management company in Delhi NCR.",
+
+  icons: {
+    icon: "/android-chrome-192x192.png",
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
 };
+
 
 export default function RootLayout({
   children,

@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-import Aboutpage from "./Aboutpage";
+import AboutPage from "@/app/about/Aboutpage";
+import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About Us | Event Management Company in Delhi (EMD)",
@@ -65,59 +65,84 @@ export const metadata: Metadata = {
       "https://www.event-management-delhi.com/assets/img/event-management-delhi-com.jpg",
     ],
   },
-
-  icons: {
-    icon: [
-      {
-        url: "/favicon.ico",
-      },
-      {
-        url: "/favicon-32x32.png",
-        sizes: "32x32",
-        type: "image/png",
-      },
-      {
-        url: "/favicon-16x16.png",
-        sizes: "16x16",
-        type: "image/png",
-      },
-      {
-        url: "/android-chrome-192x192.png",
-        sizes: "192x192",
-        type: "image/png",
-      },
-      {
-        url: "/android-chrome-512x512.png",
-        sizes: "512x512",
-        type: "image/png",
-      },
-    ],
-
-    apple: [
-      {
-        url: "/apple-touch-icon.png",
-        sizes: "180x180",
-        type: "image/png",
-      },
-    ],
-
-    shortcut: "/favicon.ico",
-  },
-
-  authors: [{ name: "Event Management Delhi" }],
-  creator: "Event Management Delhi",
-  publisher: "Event Management Delhi",
-
-  other: {
-    "DC.title": "Event Management Delhi",
-    "geo.region": "IN-UP",
-    "copyright": "Event Management Delhi",
-    "coverage": "India",
-  },
 };
 
- export default function AboutPage() {
+// About Page JSON-LD Schema
+
+const aboutPageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.event-management-delhi.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "About",
+          item: "https://www.event-management-delhi.com/about",
+        },
+      ],
+    },
+    {
+      "@type": "Organization",
+      name: "Event Management company",
+      url: "https://www.event-management-delhi.com",
+      logo: "https://www.event-management-delhi.com/assets/img/logo/event-management-company-in-delhi.webp",
+      description:
+        "Looking for an Event Management Company in Delhi? Hire the best planners for corporate events, weddings, parties, and exhibitions in Delhi NCR.",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "214 ABC Tower, Sector 135",
+        addressLocality: "Noida",
+        addressRegion: "UP",
+        postalCode: "201301",
+        addressCountry: "IN",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+91-9810617123",
+        contactType: "customer service",
+        areaServed: "IN",
+        availableLanguage: ["en", "hi"],
+      },
+    },
+    {
+      "@type": "ProfessionalService",
+      name: "Event Management Delhi",
+      url: "https://www.event-management-delhi.com/",
+      description: "Professional event management services in Delhi NCR.",
+      image:
+        "https://www.event-management-delhi.com/assets/img/event-management-delhi-com.jpg",
+      areaServed: {
+        "@type": "AdministrativeArea",
+        name: "Delhi NCR",
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Delhi",
+        addressRegion: "Delhi NCR",
+        addressCountry: "IN",
+      },
+    },
+  ],
+};
+
+export default function page(){
     return (
-    <Aboutpage />
-);
+       <main>
+         <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(aboutPageSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+      <AboutPage />
+      </main>
+  )
 }
