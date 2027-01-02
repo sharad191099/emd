@@ -2,11 +2,11 @@
 import { useEffect, useState } from "react";
 
 const backgroundImages = [
-  "/img/Homeheroimg/bharat-shakti.webp",
-  "/img/Homeheroimg/event-management-company-in-delhi.webp",
-  "/img/Homeheroimg/slider001.jpg",
-  "/img/Homeheroimg/tata-power.webp",
-  "/img/Homeheroimg/unccd-cop14.webp",
+  "/assets/img/hero/bharat-shakti.webp",
+  "/assets/img/hero/event-management-company-in-delhi.webp",
+  "/assets/img/hero/slider001.jpg",
+  "/assets/img/hero/tata-power.webp",
+  "/assets/img/hero/unccd-cop14.webp",
 ];
 
 export default function HeroSection() {

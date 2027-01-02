@@ -1,4 +1,4 @@
-import HeroHeader from "../../components/About/Header";
+import HeroHeader from "@/components/About/Header";
 
 export default function EMDPage() {
   return (
@@ -15,7 +15,7 @@ export default function EMDPage() {
           { label: "Professional Event Planning Services" },
         ]}
         mediaType="video"
-        mediaSrc="https://www.event-management-delhi.com/assets/videos/845612.mp4"
+        mediaSrc="/assets/videos/845612.mp4"
         badgeText="PLAN •CREATE •MANAGE •EXECUTE "
       />
 
@@ -286,7 +286,7 @@ export default function EMDPage() {
 
         {/* CONTACT */}
 
-        <section className="rounded-2xl border border-blue-100 bg-blue-50 p-6 md:p-6">
+        <section className="rounded-2xl border border-blue-100 bg-blue-50 shadow-[0_5px_15px_rgba(0,0,0,0.20)] p-6 md:p-6">
           <h2 className="mb-5 text-3xl font-semibold text-slate-900">
             Get in Touch with EMD - Event Management
           </h2>

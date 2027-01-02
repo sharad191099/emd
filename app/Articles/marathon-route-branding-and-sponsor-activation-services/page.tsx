@@ -19,7 +19,7 @@ export default function marathonroutepage() {
             />
 
       <section className="mb-25 mx-auto max-w-[1350px] px-5 py-16 md:px-8 md:py-10">
-
+              
         {/* Upper Fixed Paragraph */}
         <div className="mb-16">
           <p className="text-justify text-sm leading-7 text-gray-900 sm:text-base md:leading-6 md:text-[16px]">
@@ -30,11 +30,11 @@ export default function marathonroutepage() {
          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2 overflow-hidden">
 
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-1.jpg"
+              src="/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-1.jpg"
               className="h-auto max-h-[700px] w-full object-cover"
             />
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-2.jpg"
+              src="/assets/img/blogs/marathon-route-branding-and-sponsor-activation-services-2.jpg"
               className="h-auto max-h-[700px] w-full object-cover"
             />
           </div>

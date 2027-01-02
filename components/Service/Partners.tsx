@@ -1,16 +1,18 @@
+import Image from "next/image";
+
 const partners = [
-  { name: "Zee Media", image: "/img/partnerimg/zee_media.png" },
-  { name: "Samsung", image: "/img/partnerimg/logo-16.png" },
-  { name: "Aristocrat", image: "https://www.event-management-delhi.com/assets/img/logo/logo-8.png" },
-  { name: "Ministry of Health", image: "/img/partnerimg/logo-13.png" },
-  { name: "Honda", image: "https://www.event-management-delhi.com/assets/img/logo/logo-22.png" },
-  { name: "HT Media", image: "/img/partnerimg/ht-media-logo.png" },
-  { name: "Infosys", image: "/img/partnerimg/infosys.jpg" },
-  { name: "LG", image: "https://www.event-management-delhi.com/assets/img/logo/logo-9.png" },
-  { name: "Oracle", image: "/img/partnerimg/logo-14.png" },
-  { name: "Reliance", image: "https://www.event-management-delhi.com/assets/img/logo/logo-25.png" },
-  { name: "BookMyShow", image: "/img/partnerimg/logo-11.png" },
-  { name: "Barclays", image: "https://www.event-management-delhi.com/assets/img/logo/logo-21.png" },
+  { name: "Zee Media", image: "/assets/img/client/zee-media-logo.webp" },
+  { name: "Samsung", image: "/assets/img/client/samsung-logo.webp" },
+  { name: "Aristocrat", image: "/assets/img/client/aristo-crat-logo.webp" },
+  { name: "Ministry of Health", image: "/assets/img/client/government-logo.webp" },
+  { name: "Honda", image: "/assets/img/client/honda-logo.webp" },
+  { name: "HT Media", image: "/assets/img/client/ht-media-logo.webp" },
+  { name: "Infosys", image: "/assets/img/client/infosys-logo.webp" },
+  { name: "LG", image: "/assets/img/client/lg-logo.webp" },
+  { name: "Oracle", image: "/assets/img/client/oracle-logo.webp" },
+  { name: "Reliance", image: "/assets/img/client/reliance-logo.webp" },
+  { name: "BookMyShow", image: "/assets/img/client/logo-11.png" },
+  { name: "Barclays", image: "/assets/img/client/barclays-logo.webp" },
 ];
 
 export default function Partners() {
@@ -26,16 +28,18 @@ export default function Partners() {
       </div>
 
       {/* Logo grid */}
-      <div className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-3">
-        {partners.map((partner) => (
+      <div className="grid w-full grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5">
+        {partners.map((partner, index) => (
           <div
-            key={partner.name}
-            className="flex h-24 items-center justify-center border border-gray-200 bg-white p-4 transition-all duration-500 hover:border-[#1675b9] hover:shadow-md"
+            key={index}
+            className="flex h-[100px] w-[180px] items-center justify-center overflow-hidden border border-gray-200 p-3"
           >
-            <img
+            <Image
               src={partner.image}
               alt={partner.name}
-              className="max-h-full max-w-full object-contain"
+              width={150}
+              height={70}
+              className="max-h-full w-full object-contain"
             />
           </div>
         ))}

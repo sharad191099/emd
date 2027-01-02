@@ -3,18 +3,18 @@ import Link from "next/link";
 
 const navLinks = [
   { name: "HOME", href: "/" , hasDropdown: false},
-  { name: "ABOUT", href: "/About", hasDropdown: false},
-  { name: "SERVICES", href: "/Services", hasDropdown: true },
-  { name: "ARTICLES", href: "/Articles", hasDropdown: false },
+  { name: "ABOUT", href: "/about", hasDropdown: false},
+  { name: "SERVICES", href: "/service", hasDropdown: true },
+  { name: "ARTICLES", href: "/articles", hasDropdown: false },
   { name: "CONTACT", href: "/contact", hasDropdown: false }
 ];
 const services= [
-  {title: "CORPORATE EVENT", href: "/Services/corporate-event"},
-  {title: "EXHIBITION ORGANISER", href: "/Services/exhibition-organiser"},
-  {title: "SPORTS EVENT", href: "/Services/sports-event"},
-  {title: "ANNUAL DAY & SALES MEET", href: "/Services/annual-and-sales-meet-organiser"},
-  {title: "BRAND PROMOTION & LAUNCH", href: "/Services/brand-promotion-company"},
-  {title: "ENTERTAINMENT FOR EVENT", href: "/Services/corporate-event-entertainment-services"}
+  {title: "CORPORATE EVENT", href: "/service/corporate-event"},
+  {title: "EXHIBITION ORGANISER", href: "/service/exhibition-organiser"},
+  {title: "SPORTS EVENT", href: "/service/sports-event-organiser"},
+  {title: "ANNUAL DAY & SALES MEET", href: "/service/annual-and-sales-meet-organiser"},
+  {title: "BRAND PROMOTION & LAUNCH", href: "/service/brand-promotion-company"},
+  {title: "ENTERTAINMENT FOR EVENT", href: "/service/corporate-event-entertainment-services"}
 ]
 
 export default function Header() {
@@ -26,7 +26,7 @@ export default function Header() {
         <Link href="/" className="shrink-0">
           <div className="flex items-center gap-1 text-[#1766a6]">
             <img className="flex h-10 max-w-[1260px] items-center justify-center" 
-              src="https://www.event-management-delhi.com/assets/img/logo/emd-new-logo.webp">
+              src="/assets/img/logo/emd-new-logo.webp">
               </img>
           </div>
         </Link>
@@ -48,7 +48,7 @@ export default function Header() {
               )}
             </Link>
 
-            {/* Services Dropdown */}
+            {/* service Dropdown */}
             {link.name.toLowerCase() === "services" && (
               <div
                 className="invisible absolute left-0 top-full z-50 w-[260px] translate-y-2 bg-[#101010] px-7 py-8 opacity-0 shadow-xl transition-all duration-300 ease-out group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100"

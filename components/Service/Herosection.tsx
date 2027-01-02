@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 type HerosectionProps = {
   breadcrumb: {
    label: string;
@@ -148,12 +149,15 @@ export default function Herosection({
           </div>
         </div>
       </div>
-      <div className="flex min-h-[25px] w-full items-center justify-center">
-      <img
-        src = "	https://event-management-delhi.com/assets/img/shape/star-1.png"
-        alt = "Star">
-        </img>
-        </div>
+     <div className="flex min-h-[25px] w-full items-center justify-center">
+        <Image
+          src="/assets/img/shape/star-1.png"
+          alt="Star"
+          width={150}
+          height={150}
+          className="object-contain"
+        />
+      </div>
     </section>
   );
 }

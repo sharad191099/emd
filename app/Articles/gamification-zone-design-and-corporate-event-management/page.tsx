@@ -29,12 +29,12 @@ export default function gamificationzonepage() {
          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2 overflow-hidden">
 
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/gamification-zone-design-and-corporate-event-management-1.jpg"
+              src="/assets/img/blogs/gamification-zone-design-and-corporate-event-management-1.jpg"
               alt="Corporate cricket event"
               className="h-auto max-h-[700px] w-full object-cover"
             />
             <img
-              src="https://www.event-management-delhi.com/assets/img/blogs/gamification-zone-design-and-corporate-event-management-2.jpg"
+              src="/assets/img/blogs/gamification-zone-design-and-corporate-event-management-2.jpg"
               alt="Corporate cricket event"
               className="h-auto max-h-[700px] w-full object-cover"
             />
