@@ -39,7 +39,7 @@
     {"question": "Do you handle corporate branding and décor?",
      "answer":"Yes. We manage complete event branding, stage design, décor, signage, and visual identity aligned with brand guidelines."},
     {"question": "How early should we contact you to plan a corporate event?",
-     "answer":"We recommend contacting us 4–6 weeks in advance for standard events and 2–3 months in advance for large-scale conferences or exhibitions."}
+     "answer":"We recommend contacting us 4-6 weeks in advance for standard events and 2-3 months in advance for large-scale conferences or exhibitions."}
     ],
     "lowerServices": [
     {"id": 1,"number": "01","title": "Exhibitions & Conference Events","description": "We plan and manage exhibitions and conferences with smooth coordination and production setup.","link": "#"},
